@@ -1,0 +1,3 @@
+,CAGR,Volatility,Sharpe,Max drawdown,Beta,Alpha,Alpha t-stat
+Base rule,0.123934,0.238286,0.528207,-0.402626,1.04588,-0.00652334,-0.157137
+Volatility-adjusted,0.081076,0.194207,0.398359,-0.392652,0.859989,-0.0314953,-0.954684

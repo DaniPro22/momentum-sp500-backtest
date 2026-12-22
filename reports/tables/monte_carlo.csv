@@ -1,0 +1,4 @@
+,p5,median,p95,strategy,percentile
+Same costs as the strategy,422468,573687,778920,901326,99.2447
+No costs on either side,580793,788683,1.07083e+06,1.19256e+06,98.6915
+"Sharpe ratio, no costs",0.526181,0.688697,0.854702,0.825488,91.2842
